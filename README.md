@@ -37,6 +37,7 @@ Print settings:
 | Diodes | 1 | $1.10 | [Link](https://www.aliexpress.com/item/1005003394917074.html?mp=1) | |
 | Seeed Xiao RP2040 | 1 | $4.90 | [Link](https://www.seeedstudio.com/Seeed-Studio-XIAO-RP2040-Pre-Soldered-p-6333.html) | |
 | Pins | 1 | $0.50 | [Link](https://www.aliexpress.com/item/4001198421663.html?algo_exp_id=00f90cdb-f918-42e6-a130-e38f20f6ef74-9&pdp_ext_f=%7B%22order%22%3A%2221710%22%2C%22spu_best_type%22%3A%22price%22%2C%22eval%22%3A%22price%22%2C%22fromPage%22%3A%22search%22%7D&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A4001198421663%7C_p_origin_prod%3A) | |
+| Case | 1 | $6.00 | www.printinglegion.com | Won't include it in the price going to print it on my own | 
 | Tax & Shipping | | $39.27 | | |
 | **Total Price (USD)** | | **$60.55** | | |
 
