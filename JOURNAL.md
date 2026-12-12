@@ -37,7 +37,7 @@ Fixed a problem with the wiring of the keypad, then made the component list for 
 
 **5h**
 
-Redid the whole thing, still not finished though. I might be stupid, but fusion is stupider. Going to add fillet to the edges and add the holes a bit later.
+Redid the whole thing, still not finished though. I might be stupid, but fusion is stupider. Going to add fillet to the edges and add the holes a bit later.                                          
 I want to finish the 3D modeling so badly
 ![Screenshot 2026-10-18 150818](https://halflife.hackclub-assets.com/sessions/1KXLVB8rP6pAw5De3PjOnIS89eGAVRih/da098e5c081969b476e89a500c39bf5c7336d52fe3ac79752c6257a3acfab737.png)
 
@@ -54,7 +54,7 @@ I want to finish the 3D modeling so badly
 **7h**
 
 Finally, I finished designing the enclosure. Making the mounting points took too much time.
-The fillet corners need a little more work although. Will be finalising it when its time to print          .
+The fillet corners need a little more work although. Will be finalising it when its time to print          . 
 
 ![Screenshot 2026-10-18 202418](https://halflife.hackclub-assets.com/sessions/1KXLVB8rP6pAw5De3PjOnIS89eGAVRih/7010ec2aef16e6db55b56e814054b21d30a5b0cd126e0b5b00f20881e4e54029.png)
 
@@ -80,8 +80,8 @@ Tried many times to make the snap-fit wedges work and have a bit of tolerance; c
 
 ![Screenshot 2026-10-22 162036](https://halflife.hackclub-assets.com/sessions/1KXLVB8rP6pAw5De3PjOnIS89eGAVRih/57dbd554b38508d0e5b6e0b3d3b06eaf4d8c3bf7f324e5c9813cf913b5abaac5.png)
 
- unfortunately.
-Will be trying again later if it doesn't work, will be using screws instead. Hopefully it works tho
+ unfortunately. 
+Will be trying again later if it doesn't work, will be using screws instead. Hopefully it works tho 
 
 ![Screenshot 2026-10-22 195053](https://halflife.hackclub-assets.com/sessions/1KXLVB8rP6pAw5De3PjOnIS89eGAVRih/2afec7e1cd107b566a309bab9043156cd9bf83d3388117eb0b2f73bae7060c2f.png)
 
@@ -115,7 +115,7 @@ I finally did it! I found a tool named Offset Face, which lets me offset the fac
 
 **2.3h**
 
-The final version was somehow not saved, and I had to redo so many things. Luckily, I finished fast.  I also found some problems and I had to fix them all.
+The final version was somehow not saved, and I had to redo so many things. Luckily, I finished fast.  I also found some problems and I had to fix them all.                                                
 .
 ![Screenshot 2026-11-18 152541](https://halflife.hackclub-assets.com/sessions/1KXLVB8rP6pAw5De3PjOnIS89eGAVRih/05865f5c0f3e8560808bb404170a709d63342ca1588b4dbed19c8455229c29d3.png)
 
