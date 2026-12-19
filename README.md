@@ -7,6 +7,23 @@
 
 This is a keypad (& keyboard) made for the Half-life event by Hack-Club.
 
+# Features 
+- 2x Knobs                                                                                                                                                                        
+- 10x customizable keys
+- KMK firmware 
+
+
+# Enclosure
+No screws needed! The snap design allows easy and fast access in case something goes wrong (hopefully  nothing)
+<img width="779" height="792" alt="Screenshot 2026-11-18 151607" src="https://github.com/user-attachments/assets/b50fb15f-e33a-488f-8508-f7df5997be78" />
+<img width="1206" height="495" alt="Screenshot 2026-11-18 152224" src="https://github.com/user-attachments/assets/16bedb68-650f-47da-8e55-a57c1887e5fb" />
+<img width="1192" height="855" alt="Screenshot 2026-11-18 152541" src="https://github.com/user-attachments/assets/489c42b9-4179-4ee6-b5f8-163c61843aeb" />
+Print settings:
+- Material: PLA
+- Infill: 20%
+- Color: Black
+- Layer Height: 0.2mm
+
 # Usage
 
 I will be assigning the buttons on the keypad for various custom shortcuts depending on the program; for example, in Fusion 360 I'm planning to assign a button for undo(CTRL+Z), one for redo(SHIFT+CTRL+Z), and one of the encoders for zooming in and out. In Premiere Pro, the same undo/redo shortcuts ; however, the encoder will be assigned for scrubbing the timeline. The other encoder will always be assigned to volume up/down and mute for the click.
@@ -21,22 +38,7 @@ I will be assigning the buttons on the keypad for various custom shortcuts depen
 6. Check for any excess solder to make sure you won't fry the components
 7. Upload the firmware (WIP)
 8. Enjoy!
-# Features 
-- 2x Knobs                                                                                                                                                                        
-- 10x customizable keys
-- KMK firmware
 
-# Enclosure
-No screws needed! The snap design allows easy and fast access in case something goes wrong (hopefully  nothing)
-<img width="779" height="792" alt="Screenshot 2026-11-18 151607" src="https://github.com/user-attachments/assets/b50fb15f-e33a-488f-8508-f7df5997be78" />
-<img width="1206" height="495" alt="Screenshot 2026-11-18 152224" src="https://github.com/user-attachments/assets/16bedb68-650f-47da-8e55-a57c1887e5fb" />
-<img width="1192" height="855" alt="Screenshot 2026-11-18 152541" src="https://github.com/user-attachments/assets/489c42b9-4179-4ee6-b5f8-163c61843aeb" />
-
-Print settings:
-- Material: PLA
-- Infill: 20%
-- Color: Black
-- Layer Height: 0.2mm
 
 # BOM for Keypad
 
