@@ -12,6 +12,8 @@ This is a keypad (& keyboard) made for the Half-life event by Hack-Club.
 - 10x customizable keys
 - KMK firmware 
 
+# Connectivity 
+This keypad uses a Seeed Xiao RP2040 as its controller which allows for both Bluetooth and wired connection. The firmware and driver are written using KMK which was chosen for ease of use and uncomplicated upload to the MC
 
 # Enclosure
 No screws needed! The snap design allows easy and fast access in case something goes wrong (hopefully  nothing)
