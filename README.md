@@ -31,7 +31,7 @@ Print settings:
 I will be assigning the buttons on the keypad for various custom shortcuts depending on the program; for example, in Fusion 360 I'm planning to assign a button for undo(CTRL+Z), one for redo(SHIFT+CTRL+Z), and one of the encoders for zooming in and out. In Premiere Pro, the same undo/redo shortcuts ; however, the encoder will be assigned for scrubbing the timeline. The other encoder will always be assigned to volume up/down and mute for the click.
 
 # Building Guide
-### This guide will be updated with images once I start to build the project
+### This guide will be updated with images once I start building the project
 1. Gather the parts, a soldering iron, and preferably a heat gun for the diodes
 2. Wear a mask or have a duct for the soldering fumes (They're really nasty)
 3. Start putting solder on the pads. I'm going to start with the diodes since they are the smallest part of this build and it's much easier with the board still bare.
