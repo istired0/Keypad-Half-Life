@@ -4,6 +4,7 @@
 <img width="1228" height="704" alt="Screenshot 2026-10-11 185405" src="https://github.com/user-attachments/assets/753c054b-e830-4934-9259-8b46e042bbff" />
 <img width="619" height="762" alt="Screenshot 2026-10-13 191113" src="https://github.com/user-attachments/assets/8e550d5a-967c-4c5a-98da-c2cb33159db6" />
 
+
 This is a keypad (& keyboard) made for the Half-life event by Hack-Club; I will be assigning the buttons on the keypad for various custom shortcuts depending on the program; for example, in Fusion 360 I'm planning to assign a button for undo(CTRL+Z), one for redo(SHIFT+CTRL+Z), and one of the encoders for zooming in and out. In Premiere Pro, the same undo/redo shortcuts ; however, the encoder will be assigned for scrubbing the timeline. The other encoder will always be assigned to volume up/down and mute for the click.
 
 # Building Guide
